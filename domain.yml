@@ -1,0 +1,54 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - bot_challenge
+  - ask_gvt_info
+  - ask_gvt_krishikul
+  - ask_tree_count
+  - ask_contact_info
+  - ask_farmer_income
+  - ask_farmer_count
+  - ask_water_supply
+
+responses:
+  utter_greet:
+  - text: "Hello! I am the GVT assistant. How can I help you today?"
+
+  utter_goodbye:
+  - text: "Goodbye!"
+
+  utter_iamabot:
+  - text: "I am a bot, powered by Rasa."
+
+  utter_default:
+  - text: "I'm not sure how to respond to that. Can you try rephrasing your question?"
+
+  utter_ask_gvt_info:
+  - text: "Global Vikas Trust (GVT) is a non-profit organization dedicated to the holistic development of rural India through sustainable and scalable initiatives in areas like water conservation, agriculture, and livelihood enhancement."
+
+  utter_ask_gvt_krishikul:
+  - text: "GVT Krishikul is an initiative to empower farmers with modern agricultural techniques, knowledge, and resources to improve crop yield and income."
+
+  utter_ask_tree_count:
+  - text: "GVT has planted over 5 million trees as part of its environmental conservation and afforestation efforts."
+  
+  utter_ask_contact_info:
+  - text: "You can contact GVT through their official website, email at info@globalvikastrust.org, or by visiting their head office. For specific contact details, please refer to their website."
+
+  utter_ask_farmer_income:
+  - text: "Through various GVT interventions, farmers have seen an average income increase of 50-70%, with some seeing increases of up to 300%."
+
+  utter_ask_farmer_count:
+  - text: "GVT has positively impacted the lives of over 2 million farmers across multiple states in India."
+
+  utter_ask_water_supply:
+  - text: "GVT increased water supply primarily through the construction of thousands of check dams, watershed management projects, and promoting rainwater harvesting techniques, which has significantly raised the water table in project areas."
+
+#actions:
+#  - action_gvt_response
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

@@ -1,0 +1,108 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - heyo
+    - hi there
+    - greetings
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - have a nice day
+    - see you around
+    - see you later
+    - take care
+    - catch you later
+    - talk to you soon
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot?
+    - are you a human?
+    - am I talking to a bot?
+    - am I talking to a human?
+    - are you an AI?
+    - are you a real person?
+    - is this a real human?
+
+- intent: ask_gvt_info
+  examples: |
+    - What is Global Vikas Trust?
+    - Tell me about gvt
+    - What does gvt do?
+    - Explain gvt
+    - What is the purpose of Global Vikas Trust?
+    - Can you describe what GVT is?
+    - I want to know about Global Vikas Trust
+
+- intent: ask_gvt_krishikul
+  examples: |
+    - What is GVT Krishikul?
+    - Tell me about krishikul
+    - gvt krishikul?
+    - What is the krishikul initiative?
+    - Please explain what Krishikul is
+    - Krishikul details please
+    - What does Krishikul mean?
+    - What is the goal of Krishikul?
+
+- intent: ask_tree_count
+  examples: |
+    - How many trees has GVT planted?
+    - tree planting count
+    - gvt tree plantation number
+    - what's the total number of trees planted?
+    - how many trees did gvt plant?
+    - trees planted so far
+    - total number of trees by GVT
+    - how many plantations GVT has done?
+
+- intent: ask_contact_info
+  examples: |
+    - How can I contact GVT?
+    - gvt contact info
+    - contact details for gvt
+    - how to get in touch with gvt
+    - Give me the contact information of GVT
+    - ways to contact GVT
+    - phone number or email of GVT
+
+- intent: ask_farmer_income
+  examples: |
+    - What is the farmer income increase?
+    - how much more do farmers earn
+    - farmer income
+    - income increase for farmers
+    - how has GVT improved farmer income?
+    - earnings of farmers due to GVT
+    - what is the average income growth?
+
+- intent: ask_farmer_count
+  examples: |
+    - How many farmers has GVT helped?
+    - number of farmers helped?
+    - gvt farmer count
+    - how many farmers are in the program?
+    - total number of farmers supported by GVT
+    - farmers impacted by GVT
+    - how many people has GVT supported in farming?
+
+- intent: ask_water_supply
+  examples: |
+    - how did gvt increase water supply?
+    - what about water conservation?
+    - tell me about your water projects
+    - how do you help with water
+    - gvt water supply initiatives
+    - explain how GVT manages water
+    - what is GVT doing about water shortage?
+    - water harvesting methods by GVT

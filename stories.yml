@@ -1,0 +1,53 @@
+version: "3.1"
+
+stories:
+
+- story: happy path
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- story: sad path
+  steps:
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: GVT info path
+  steps:
+  - intent: ask_gvt_info
+  - action: utter_ask_gvt_info
+
+- story: Krishikul info path
+  steps:
+  - intent: ask_gvt_krishikul
+  - action: utter_ask_gvt_krishikul
+
+- story: Water supply info path
+  steps:
+  - intent: ask_water_supply
+  - action: utter_ask_water_supply
+
+- story: Farmer count info path
+  steps:
+  - intent: ask_farmer_count
+  - action: utter_ask_farmer_count
+
+- story: Tree count info path
+  steps:
+  - intent: ask_tree_count
+  - action: utter_ask_tree_count
+
+- story: Farmer income info path
+  steps:
+  - intent: ask_farmer_income
+  - action: utter_ask_farmer_income
+
+- story: Contact info path
+  steps:
+  - intent: ask_contact_info
+  - action: utter_ask_contact_info
+
+- story: Bot challenge path
+  steps:
+  - intent: bot_challenge
+  - action: utter_iamabot

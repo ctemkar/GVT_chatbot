@@ -1,0 +1,57 @@
+version: "3.1"
+
+rules:
+  - rule: Respond to GVT info
+    steps:
+      - intent: ask_gvt_info
+      - action: utter_ask_gvt_info
+
+  - rule: Respond to Krishikul
+    steps:
+      - intent: ask_gvt_krishikul
+      - action: utter_ask_gvt_krishikul
+
+  - rule: Respond to tree count
+    steps:
+      - intent: ask_tree_count
+      - action: utter_ask_tree_count
+
+  - rule: Respond to contact info
+    steps:
+      - intent: ask_contact_info
+      - action: utter_ask_contact_info
+
+  - rule: Respond to farmer income
+    steps:
+      - intent: ask_farmer_income
+      - action: utter_ask_farmer_income
+
+  - rule: Respond to farmer count
+    steps:
+      - intent: ask_farmer_count
+      - action: utter_ask_farmer_count
+
+  - rule: Respond to water supply
+    steps:
+      - intent: ask_water_supply
+      - action: utter_ask_water_supply
+
+  - rule: Greet
+    steps:
+      - intent: greet
+      - action: utter_greet
+
+  - rule: Goodbye
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - rule: Bot challenge
+    steps:
+      - intent: bot_challenge
+      - action: utter_iamabot
+
+  - rule: Handle fallback
+    steps:
+      - intent: nlu_fallback
+      - action: utter_default
